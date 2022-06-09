@@ -1,7 +1,7 @@
 # 期中作業：請繳交一份《程式專案+報告》
 ---
 # 主題 : 證交所股票資訊爬蟲以及資料視覺化呈現方法研究+優化
-### 參考 : https://www.knowslist.com/a/P7AJGPlaqpM
+### 參考 : https://pixnashpython.pixnet.net/blog/post/47994067-%E3%80%90python%E9%87%8F%E5%8C%96%E8%B3%87%E6%96%99%E3%80%91python%E5%8F%96%E5%BE%97%E5%8F%B0%E7%81%A3%E8%AD%89%E4%BA%A4%E6%89%80%E8%B3%87%E6%96%99%EF%BC%9A
 * 模組導入
 ```
 import requests //網頁擷取
