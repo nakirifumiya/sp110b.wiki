@@ -1,7 +1,6 @@
 # 期中作業：請繳交一份《程式專案+報告》
 ---
 # 主題 : 證交所股票資訊爬蟲以及資料視覺化呈現方法研究+優化
-### 參考 : https://pixnashpython.pixnet.net/blog/post/47994067-%E3%80%90python%E9%87%8F%E5%8C%96%E8%B3%87%E6%96%99%E3%80%91python%E5%8F%96%E5%BE%97%E5%8F%B0%E7%81%A3%E8%AD%89%E4%BA%A4%E6%89%80%E8%B3%87%E6%96%99%EF%BC%9A
 * 模組導入
 ```
 import requests //網頁擷取
@@ -38,3 +37,6 @@ xw.view(df)
 ```
 * 資訊視覺化最終呈現
 ![](https://github.com/nakirifumiya/sp110b/blob/dcea9c583cea4bcf550f32b061189b959e768889/2.png)
+
+## 參考資料出處 : 
+* [【Python量化資料】Python爬取台灣證交所資料：取得台股每日收盤行情](https://pixnashpython.pixnet.net/blog/post/47994067-%e3%80%90python%e9%87%8f%e5%8c%96%e8%b3%87%e6%96%99%e3%80%91python%e5%8f%96%e5%be%97%e5%8f%b0%e7%81%a3%e8%ad%89%e4%ba%a4%e6%89%80%e8%b3%87%e6%96%99%ef%bc%9a)
